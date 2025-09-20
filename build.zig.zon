@@ -1,0 +1,13 @@
+.{
+    .name = .rivertags,
+    .version = "0.1.0",
+    .fingerprint = 0xed93c7005e48bb0b,
+    .minimum_zig_version = "0.15.0",
+    .paths = .{""},
+    .dependencies = .{
+        .wayland = .{
+            .url = "https://codeberg.org/ifreund/zig-wayland/archive/v0.4.0.tar.gz",
+            .hash = "wayland-0.4.0-lQa1khbMAQAsLS2eBR7M5lofyEGPIbu2iFDmoz8lPC27",
+        },
+    },
+}
